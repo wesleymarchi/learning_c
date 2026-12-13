@@ -1,0 +1,58 @@
+LICENÇA DE USO E REPRODUÇÃO COM ATRIBUIÇÃO OBRIGATÓRIA
+
+Copyright © 2026 Wesley Marchi
+Projeto: Learning C — Linguagem de Programação C
+Fonte: https://github.com/wesleymarchi/learning_c
+
+1. Alcance
+
+Esta licença se aplica ao código-fonte, aos exercícios, às soluções, aos
+textos e aos materiais didáticos originais deste projeto sobre os quais
+Wesley Marchi detém os direitos necessários para conceder esta autorização.
+Obras de terceiros permanecem sujeitas aos direitos e termos de seus
+respectivos titulares.
+
+2. Permissões
+
+O autor permite, gratuitamente, estudar, executar, copiar, reproduzir,
+adaptar, traduzir, apresentar e distribuir o material, no todo ou em parte,
+em qualquer meio, para fins comerciais ou não comerciais, desde que sejam
+cumpridas as condições de atribuição abaixo.
+
+3. Crédito obrigatório
+
+Ao reproduzir, compartilhar, apresentar ou distribuir o material original
+ou adaptado com base nesta licença, mantenha os avisos de autoria e inclua,
+de forma legível e acessível, o nome de Wesley Marchi, o título do projeto
+e o endereço do repositório de origem. Se houver alterações, identifique
+o material como adaptado e indique o que mudou. Não atribua ao autor
+original as suas alterações nem sugira que ele endossa a sua versão.
+
+Modelo de crédito:
+
+    Wesley Marchi — Learning C: Linguagem de Programação C.
+    https://github.com/wesleymarchi/learning_c
+
+Em um trecho de código, o crédito pode constar em comentário. Em slides,
+apostilas, vídeos e páginas, pode aparecer junto ao conteúdo ou nos créditos
+do próprio material. Em programas compilados, pode constar na documentação
+ou na tela de créditos. Ao redistribuir o repositório completo ou uma
+versão modificada dele, inclua também uma cópia desta licença.
+
+4. Descumprimento
+
+A reprodução sem o crédito exigido fica fora da autorização concedida por
+esta licença. Quando houver violação de direitos autorais, o titular poderá
+adotar as medidas extrajudiciais e judiciais cabíveis, inclusive requerer
+a correção dos créditos, a cessação do uso irregular e a reparação dos
+danos, conforme o caso e a legislação aplicável.
+
+5. Limites legais
+
+Esta licença preserva as hipóteses de uso permitidas por lei sem autorização
+do titular. Estudar os conceitos e escrever uma solução própria, de forma
+independente, não exige crédito por esta licença.
+
+Referências legais no Brasil:
+Lei nº 9.609/1998 — https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei nº 9.610/1998 — https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
