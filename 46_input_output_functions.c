@@ -14,7 +14,7 @@ int main() {
   void reverse(char *);
 
   printf("Insira um texto: \n");
-  gets(str);
+  fgets(str, sizeof(str), stdin); // gets(str) foi removida do padrão C11 porque não permite controlar a quantidade de caracteres armazenados
 
   printf("\nO reverso eh: \n");
   reverse(str);
