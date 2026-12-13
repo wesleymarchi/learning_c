@@ -13,7 +13,7 @@ int main() {
     printf("Digite o numero de colunas da matriz: ");
     scanf("%d", &colunas);
 
-    int matriz[3][3], transposta[3][3];
+    int matriz[linhas][colunas], transposta[colunas][linhas];
 
     // Leitura da matriz original
     printf("Digite os elementos da matriz (%dx%d):\n", linhas, colunas);

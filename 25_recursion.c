@@ -5,9 +5,8 @@
 long fat(long);
 
 int main() {
-    int i;
-    for (i = 1; i <= 10; i++)
-        printf("%2d! = %1d\n", i, fat(i));
+
+        printf("%2d! = %1d\n", 3, fat(3));
 
     return 0;
 }

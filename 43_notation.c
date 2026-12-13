@@ -12,7 +12,7 @@ int main() {
 
   printf("\nNotacao ponteiro offset:\n");
   for (offset = 0; offset < 4; offset++)
-    printf("*(arr + %d) = %d\n", offset, *(arr + offset));
+    printf("*(arr + %d) = %d\n", offset, *(arr + offset)); // pos atual + index
 
   printf("\nNotacao subscrito de ponteiro:\n");
   for (i = 0; i < 4; i++)

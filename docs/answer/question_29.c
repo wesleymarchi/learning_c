@@ -10,7 +10,7 @@ float media(Aluno *a) {
 }
 
 const char* situacao(float m) {
-    return m >= 6 ? "Aprovado" : "Reprovado";  // operador ternário
+    return m >= 60 ? "Aprovado" : "Reprovado";  // operador ternário
 }
 
 int main() {

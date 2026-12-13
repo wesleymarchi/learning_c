@@ -17,5 +17,6 @@ int main() {
 }
 
 int cuboPorValor(int n) {
+	n = 2;
 	return n * n * n;
 }

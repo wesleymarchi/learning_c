@@ -31,6 +31,7 @@ int main() {
     }
     printf("\n");
 
+    printf("%d", sizeof(vetor));
     // Libera a memória alocada
     free(vetor);
 

@@ -5,7 +5,7 @@
 int main() {
     int n, palpite, tentativas = 0;
 
-    srand(time(NULL));
+    srand(time(NULL)); // Inicializa (semente) o gerador de números aleatórios
     n = rand() % 50 + 1; // Número aleatório de 1 a 50
 
     printf("Tente adivinhar o numero de 1 a 50. Voce tem 5 tentativas.\n");

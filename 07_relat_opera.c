@@ -11,7 +11,7 @@ int main() {
     printf("Insira o segundo numero:\n");
     scanf("%d", &y);
 
-    if (x == y)
+    if (x == y)  // x = 2   y = 2
       printf("%d eh igual a %d\n", x, y);
 
     if (!(x != y))

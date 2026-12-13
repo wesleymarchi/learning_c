@@ -11,6 +11,9 @@ int main() {
     a = 9;
     aPtr = &a;  // Atribui o endereco de a
 
+    a = 5;
+    *aPtr = 3;
+
     printf("O endereco de a eh %p\nO valor de aPtr eh %p\n\n", &a, aPtr);
     printf("O valor de a eh %d\nO valor de *aPtr eh %d\n\n", a, *aPtr);
     printf("Sabendo que * e & complementam-se mutuamente.\n&*aPtr = %p\n*&aPtr = %p\n", &*aPtr, *&aPtr);

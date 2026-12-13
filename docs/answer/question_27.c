@@ -1,3 +1,8 @@
+/* Crie uma struct chamada Pessoa com os campos nome, idade e altura. No main,
+leia os dados de uma pessoa (a partir do teclado) e mostre-os na tela utilizando um
+ponteiro
+ */
+
 #include <stdio.h>
 
 typedef struct {
@@ -21,7 +26,7 @@ int main() {
 
     printf("Dados da pessoa");
     printf("\nNome: %s", ptr->nome);
-    printf("\nIdade: %d", ptr->idade);
+    printf("Idade: %d", ptr->idade);
     printf("\nAltura: %.2f", ptr->altura);
 
     return 0;

@@ -30,5 +30,6 @@ int main() {
 
     printf("\nProduto mais caro: %s (R$ %.2f)\n", produtos[maiorIndex].nome, produtos[maiorIndex].preco);
     printf("Media de preco: R$ %.2f\n", soma / 5);
+
     return 0;
 }
